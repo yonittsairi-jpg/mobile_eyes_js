@@ -1,0 +1,16 @@
+{
+  "name": "eyes_mobile",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mobile_web_js.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "@applitools/eyes-selenium": "^4.82.14",
+    "chromedriver": "^133.0.1",
+    "selenium-webdriver": "^4.38.0"
+  }
+}
